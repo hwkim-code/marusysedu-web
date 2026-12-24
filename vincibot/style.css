@@ -8,8 +8,8 @@ h1,h2,h3,p,ul,dl,dd,figure{margin:0;padding:0}ul{list-style:none}
 h1{font-size:clamp(46px,7.4vw,96px);line-height:1.05;font-weight:900;letter-spacing:-.04em}
 h1 small{display:block;font-size:.46em;letter-spacing:-.02em;margin-top:.2em}
 h2{font-size:clamp(28px,3.6vw,44px);line-height:1.25;font-weight:900;letter-spacing:-.035em;text-wrap:balance}
-h3{font-size:20px;line-height:1.4;font-weight:700;letter-spacing:-.02em}
-p{max-width:62ch}a{color:var(--violet);font-weight:700;text-underline-offset:4px}
+h3{font-size:20px;line-height:1.4;font-weight:700;letter-spacing:-.02em;text-wrap:balance}
+p,li{text-wrap:pretty}.pack p,.photo p,.split p,.lib p,.can li{text-wrap:balance}a{color:var(--violet);font-weight:700;text-underline-offset:4px}
 a:focus-visible,iframe:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:4px}
 header,section,footer{padding-inline:max(5vw,18px,calc((100vw - 1200px)/2))}
 section{padding-block:clamp(56px,7vw,104px)}
@@ -22,7 +22,7 @@ header nav a{flex:none;padding:14px 12px;color:var(--ink);font-size:16px;font-we
 .hero div{padding-bottom:clamp(40px,8vw,120px)}.hero>img{height:min(76vh,700px);width:auto;margin-inline:auto;object-fit:contain;padding-bottom:28px}
 .hero .top{font-size:clamp(20px,2.3vw,30px);line-height:1.4;font-weight:700;letter-spacing:-.03em;margin-bottom:14px}
 .hero mark{background:#fbf36b;color:inherit;padding:0 .2em}
-.hero .lead{font-size:clamp(17px,1.5vw,20px);margin-top:20px;max-width:34em}
+.hero .lead{font-size:clamp(17px,1.5vw,20px);margin-top:20px;max-width:none}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:8px 26px;border-radius:10px;background:var(--violet);color:var(--paper);text-decoration:none}.btn:hover{background:#352b63}
 .hero .btn{background:var(--orange);color:#1d1428;margin:26px 18px 0 0}.hero .btn:hover{background:#ff9440}.hero .btn+a{display:inline-block;padding:12px 0;color:var(--ink)}
 .g2,.g3,.g4,.g6{display:grid;gap:28px clamp(18px,2.4vw,32px)}
