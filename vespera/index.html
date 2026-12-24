@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap">
-<link rel="stylesheet" href="style.css?v=daa52363">
+<link rel="stylesheet" href="style.css?v=d98487bc">
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "name": "AI 천체망원경 베스페라(Vespera) | 마르시스에듀", "description": "앱에서 천체를 고르면 스스로 찾아 촬영하고 합성하는 AI 천체망원경 베스페라. 베스페라 2, 베스페라 3, 베스페라 프로의 사양 비교와 촬영 갤러리, 한국어 사용자 가이드를 안내합니다.", "url": "https://marusysedu.clevermate.kr/vespera/", "inLanguage": "ko", "primaryImageOfPage": "https://marusysedu.clevermate.kr/vespera/img/og.jpg", "publisher": {"@type": "Organization", "name": "마르시스에듀", "url": "https://marusysedu.clevermate.kr/"}}, {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "베스페라 2"}, {"@type": "ListItem", "position": 2, "name": "베스페라 3"}, {"@type": "ListItem", "position": 3, "name": "베스페라 프로"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "마르시스에듀", "item": "https://marusysedu.clevermate.kr/"}, {"@type": "ListItem", "position": 2, "name": "AI 천체망원경 베스페라", "item": "https://marusysedu.clevermate.kr/vespera/"}]}]}
 </script>
@@ -26,7 +26,9 @@
 <body>
 <header>
   <a class="logo" href="https://marusysedu.clevermate.kr/"><img src="img/logo.webp?v=5a0a25" width="418" height="99" alt="마르시스에듀 홈페이지"></a>
-  <nav aria-label="페이지 메뉴"><a href="#about">특징</a><a href="#gallery">촬영 갤러리</a><a href="#atlas">우주도감</a><a href="#app">앱</a><a href="#mode">관측 모드</a><a href="#model">모델 비교</a><a href="#library">자료실</a><a href="#package">패키지</a><a href="#contact">문의</a></nav>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="menu">메뉴</button>
+  <nav id="menu" aria-label="페이지 메뉴"><a href="#about">특징</a><a href="#gallery">촬영 갤러리</a><a href="#atlas">우주도감</a><a href="#app">앱</a><a href="#mode">관측 모드</a><a href="#model">모델 비교</a><a href="#library">자료실</a><a href="#package">패키지</a><a href="#contact">문의</a></nav>
+  <script>(function(h,b){function set(o){h.classList.toggle('open',o);b.setAttribute('aria-expanded',o)}h.classList.add('js');b.onclick=function(){set(!h.classList.contains('open'))};document.addEventListener('click',function(e){if(!h.contains(e.target)||e.target.closest('nav a'))set(false)});document.addEventListener('keydown',function(e){if(e.key=='Escape'&&h.classList.contains('open')){set(false);b.focus()}})})(document.querySelector('header'),document.querySelector('.menu'))</script>
 </header>
 <main>
 <section class="hero">
@@ -141,6 +143,7 @@
     <article><img src="img/m3.webp?v=aab8eb" width="600" height="450" loading=lazy alt="베스페라 3"><h3>베스페라 3</h3><p class="tag">프리미엄 스마트 천체망원경</p><p>김서림 방지 기능과 128GB 저장 공간, 11시간 배터리로 장시간 관측에 맞춘 모델입니다.</p></article>
     <article><img src="img/mp.webp?v=6bd76c" width="600" height="450" loading=lazy alt="베스페라 프로"><h3>베스페라 프로</h3><p class="tag">천체 촬영의 마스터피스</p><p>세 모델 중 해상력이 가장 높고 50MP 모자이크를 지원하는 전문가형 모델입니다.</p></article>
   </div>
+  <p class="swipe">표를 옆으로 밀면 다른 모델도 볼 수 있습니다 <span aria-hidden="true">→</span></p>
   <div class="table" tabindex="0" role="region" aria-label="베스페라 모델 사양 비교표"><table>
     <thead><tr><th scope="col">항목</th><th scope="col">베스페라 2</th><th scope="col">베스페라 3</th><th scope="col">베스페라 프로</th></tr></thead>
     <tbody><tr><th scope="row">센서</th><td>Sony IMX585, 8.3MP</td><td>Sony IMX585, 8.3MP</td><td>Sony IMX676, 12.5MP</td></tr><tr><th scope="row">모자이크 최대</th><td>24MP</td><td>24MP</td><td>50MP</td></tr><tr><th scope="row">기본 시야</th><td>2.5°×1.4°</td><td>2.5°×1.4°</td><td>1.6°×1.6°</td></tr><tr><th scope="row">최대 시야(모자이크)</th><td>4.33°×2.43°</td><td>4.33°×2.43°</td><td>4.18°×2.45°</td></tr><tr><th scope="row">디테일 해상력</th><td>2.39초각</td><td>2.44초각</td><td>1.60초각</td></tr><tr><th scope="row">구경 / 초점거리</th><td>50mm / 250mm</td><td>50mm / 245mm</td><td>50mm / 250mm</td></tr><tr><th scope="row">배터리</th><td>4시간</td><td>11시간</td><td>11시간</td></tr><tr><th scope="row">저장 공간</th><td>28GB</td><td>128GB(가용 115GB)</td><td>225GB</td></tr><tr><th scope="row">김서림 방지</th><td>별매</td><td>기본 탑재</td><td>기본 탑재</td></tr><tr><th scope="row">이미지 처리</th><td>-</td><td>-</td><td>BalENS 엔진</td></tr><tr><th scope="row">삼각대</th><td>2단 조절 삼각대</td><td>알루미늄 삼각대</td><td>2단 조절 삼각대</td></tr><tr><th scope="row">보증</th><td>3년</td><td>5년</td><td>3년</td></tr></tbody>
