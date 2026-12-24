@@ -7,7 +7,7 @@ img{display:block;max-width:100%;height:auto}
 h1,h2,h3,h4,p,ul,dl,dd,figure{margin:0;padding:0}ul{list-style:none}
 h2,.tag{font-family:"Black Han Sans","Noto Sans KR",sans-serif;font-weight:400}
 h2{font-size:clamp(24px,3.7vw,46px);line-height:1.25;text-wrap:balance}
-h3{font-size:22px;line-height:1.4}h4{font-size:18px;line-height:1.5}
+h3{font-size:22px;line-height:1.4}h3 small,th small,label small{margin-left:4px;font-size:.78em;font-weight:500}h4{font-size:18px;line-height:1.5}
 a{color:var(--deep);font-weight:700;text-underline-offset:4px}
 a:focus-visible,input:focus-visible+label{outline:3px solid var(--orange);outline-offset:3px;border-radius:4px}
 header,section,footer{padding-inline:max(5vw,18px,calc((100vw - 1180px)/2))}
