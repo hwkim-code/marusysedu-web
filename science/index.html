@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
-<link rel="stylesheet" href="style.css?v=ddbdde45">
+<link rel="stylesheet" href="style.css?v=2ed9afa9">
 <script>(function(){var o={"mx": "microscope/", "vs": "telescope/", "class-vs": "telescope/#class", "library-vs": "telescope/#library", "c-sun": "telescope/#c-sun", "c-deep": "telescope/#c-deep", "c-night": "telescope/#c-night"},k=location.hash.slice(1);if(Object.hasOwn(o,k))location.replace(o[k])})()</script>
 </head>
 <body>
@@ -25,8 +25,8 @@
 <main>
 <section class="intro"><h1>과학 선생님을 위한<br>디지털현미경과 스마트망원경</h1><div><p>작은 세포부터 먼 은하까지, 교실에서 함께 관찰하는 과학 수업을 제안합니다.</p><p class="go"><a href="#library" class=btn>수업자료 보기</a><a href="#contact" class=btn>견적·시연 문의</a></p></div></section>
 <div class="duo">
-  <section class="mx"><div><h2>스마트현미경 MX2-AS</h2><p>4.3인치 화면으로 모둠이 함께 관찰합니다.</p><p class="go"><a href="microscope/" class=btn>스마트현미경 보기</a><a href="microscope/#number">주문 안내</a><a href="https://www.marusysmall.co.kr/product/detail.html?product_no=1553">공식몰</a></p></div><img src="img/mx2.webp" width="1300" height="1173" alt="손에 든 휴대 모드와 스탠드에 꽂은 모드의 스마트현미경 MX2-AS"></section>
-  <section class="vs"><img src="img/hero-m.webp" width="900" height="800" alt="밤하늘 아래 삼각대 위에 서 있는 베스페라 3"><div><h2>AI 천체망원경 베스페라</h2><p>앱에서 천체를 고르면 베스페라(Vespera)가 스스로 찾아 촬영합니다.</p><p class="go"><a href="telescope/" class=btn>베스페라 보기</a><a href="telescope/#number">주문 안내</a><a href="https://vaoniskorea.com/">공식몰</a></p></div></section>
+  <section class="mx"><div><h2>스마트현미경 MX2-AS</h2><p>4.3인치 화면으로 모둠이 함께 관찰합니다.</p><p class="go"><a href="microscope/" class=btn>스마트현미경 보기</a><a href="microscope/#number">주문 안내</a><a href="https://www.marusysmall.co.kr/product/detail.html?product_no=1553">공식몰</a></p><p class="doc"><a href="https://canva.link/mx2-as-proposal">제안서 보기</a></p></div><img src="img/mx2.webp" width="1300" height="1173" alt="손에 든 휴대 모드와 스탠드에 꽂은 모드의 스마트현미경 MX2-AS"></section>
+  <section class="vs"><img src="img/hero-m.webp" width="900" height="800" alt="밤하늘 아래 삼각대 위에 서 있는 베스페라 3"><div><h2>AI 천체망원경 베스페라</h2><p>앱에서 천체를 고르면 <span class="nb">베스페라(Vespera)가</span> 스스로 찾아 촬영합니다.</p><p class="go"><a href="telescope/" class=btn>베스페라 보기</a><a href="telescope/#number">주문 안내</a><a href="https://vaoniskorea.com/">공식몰</a></p><p class="doc"><a href="https://drive.google.com/uc?export=download&amp;id=1UYDQw5R3efWzC28welhiNAse7n87rSfD">포트폴리오 다운로드 (PDF, 12MB)</a></p></div></section>
 </div>
 
 <section id="class"><h2>수업 제안</h2><p>활동을 누르면 진행 순서와 준비물을 볼 수 있습니다.</p>
@@ -63,7 +63,7 @@ document.querySelectorAll('.share').forEach(b=>b.onclick=()=>copy(b,location.ori
 document.getElementById('form').onclick=e=>copy(e.currentTarget,"학교명: \n제품: \n수량: \n도입 시기: \n요청 서류(견적서, 규격서, 인증서): \n문의 내용: ",'문의 양식을 복사했습니다. 카카오톡 대화창에 붙여 넣어 주세요.');
 const menu=[...document.querySelectorAll('header nav a')];
 const seen=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){const k=x.target.id;menu.forEach(m=>m.getAttribute('href')==='#'+k?m.setAttribute('aria-current','true'):m.getAttribute('aria-current')==='true'&&m.removeAttribute('aria-current'))}}),{rootMargin:'-30% 0px -69% 0px'});
-document.querySelectorAll('main>section[id]').forEach(x=>seen.observe(x));
+document.querySelectorAll('main section').forEach(x=>seen.observe(x));
 }</script>
 </body>
 </html>

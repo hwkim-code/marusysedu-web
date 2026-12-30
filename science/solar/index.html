@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
-<link rel="stylesheet" href="../style.css?v=ddbdde45">
+<link rel="stylesheet" href="../style.css?v=2ed9afa9">
 </head>
 <body>
 <header><a class="home" href="../">과학수업제안 홈</a><nav aria-label="페이지 메뉴"><a href="../telescope/">스마트<wbr>망원경</a><a href="../#class">수업 제안</a><a href="../#number">주문 안내</a><a href="../#library">교육<wbr>자료</a><a href="../microscope/" class=ot-mx>디지털<wbr>현미경</a></nav></header>
@@ -46,7 +46,7 @@ document.querySelectorAll('.share').forEach(b=>b.onclick=()=>copy(b,location.ori
 document.getElementById('form').onclick=e=>copy(e.currentTarget,"학교명: \n제품: \n수량: \n도입 시기: \n요청 서류(견적서, 규격서, 인증서): \n문의 내용: ",'문의 양식을 복사했습니다. 카카오톡 대화창에 붙여 넣어 주세요.');
 const menu=[...document.querySelectorAll('header nav a')];
 const seen=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){const k=x.target.id;menu.forEach(m=>m.getAttribute('href')==='#'+k?m.setAttribute('aria-current','true'):m.getAttribute('aria-current')==='true'&&m.removeAttribute('aria-current'))}}),{rootMargin:'-30% 0px -69% 0px'});
-document.querySelectorAll('main>section[id]').forEach(x=>seen.observe(x));
+document.querySelectorAll('main section').forEach(x=>seen.observe(x));
 }</script>
 </body>
 </html>
