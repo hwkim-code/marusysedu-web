@@ -84,7 +84,7 @@ dl.kit{margin-top:16px;font-weight:400}.kit div{padding:8px 0;gap:10px}.kit dt{f
  thead{display:none}table,tbody,tr,th,td{display:block}tr{padding:12px 16px;border-top:1px solid var(--line)}th,td,.g th{border:0;padding:0}tr.g{background:#f1f2f5;padding-block:9px}td{display:flex;align-items:center;gap:10px;min-height:48px}td:before{content:attr(data-l);flex:0 0 5em;font-size:15px;color:var(--soft)}td.none{display:none}.no{flex:1;justify-content:space-between}
  .bh{padding-block:20px}.book{grid-template-columns:96px minmax(0,1fr);gap:16px;padding:16px}.book img{width:96px}.guides li a{padding:10px 12px}.apps b{display:block}.apps a{margin:0 16px 0 0}}
 @media(max-width:900px){.feat,.soon ol{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:680px){.cmp{display:table}.cmp caption{display:table-caption}.cmp thead{display:table-header-group}.cmp tbody{display:table-row-group}.cmp tr{display:table-row}.cmp th,.cmp td{display:table-cell;padding:10px 6px;border-top:1px solid #2b3858;font-size:14px;line-height:1.45;vertical-align:top}.cmp thead th{font-size:14px;border:0}.cmp td:before{content:none}.cmp tr>:first-child{width:20%}.cmp tr:nth-last-child(-n+2) td{font-size:13px;white-space:nowrap;letter-spacing:-.03em}.soon{padding:18px}}
+@media(max-width:680px){.cmp{display:table}.cmp caption{display:table-caption}.cmp thead{display:table-header-group}.cmp tbody{display:table-row-group}.cmp tr{display:table-row}.cmp th,.cmp td{display:table-cell;padding:10px 6px;border-top:1px solid #2b3858;font-size:14px;line-height:1.45;vertical-align:top}.cmp thead th{font-size:14px;border:0}.cmp td:before{content:none}.cmp tr>:first-child{width:20%}.cmp tr:nth-last-child(-n+3) td{font-size:13px;white-space:nowrap;letter-spacing:-.03em}.soon{padding:18px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 /* 태양 관측 안내 페이지 */
@@ -115,3 +115,6 @@ header nav a[aria-current=page]{box-shadow:none;background:#f1f2f5;border-radius
 #class:has(.pick)+#number+#library{padding-top:clamp(52px,6.5vw,92px)}
 @media(max-width:800px){.phero,.pick{grid-template-columns:minmax(0,1fr)}.phero>img{max-height:300px}.pick>div{padding:18px}.pick li a{grid-template-columns:104px minmax(0,1fr)}}
 @media(max-width:680px){.cmp tr:not(.g)>th{font-size:14px}.cmp tr>:first-child{width:21%}}
+.home{margin-right:auto;color:var(--ink);font-size:15px;font-weight:500;padding:10px 0}.more.all{margin-top:14px}.cmp td a{color:var(--sky);padding:4px 0}
+@media(max-width:680px){.home{margin-right:0;padding:4px 0}}
+@media(min-width:681px) and (max-width:860px){header{gap:0 14px}header nav a{padding-inline:7px;font-size:15px}.logo img{width:120px}}
