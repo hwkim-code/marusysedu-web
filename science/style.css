@@ -86,3 +86,10 @@ dl.kit{margin-top:16px;font-weight:400}.kit div{padding:8px 0;gap:10px}.kit dt{f
 @media(max-width:900px){.feat,.soon ol{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:680px){.cmp{display:table}.cmp caption{display:table-caption}.cmp thead{display:table-header-group}.cmp tbody{display:table-row-group}.cmp tr{display:table-row}.cmp th,.cmp td{display:table-cell;padding:10px 6px;border-top:1px solid #2b3858;font-size:14px;line-height:1.45;vertical-align:top}.cmp thead th{font-size:14px;border:0}.cmp td:before{content:none}.cmp tr>:first-child{width:20%}.cmp tr:nth-last-child(-n+2) td{font-size:13px;white-space:nowrap;letter-spacing:-.03em}.soon{padding:18px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* 태양 관측 안내 페이지 */
+.top{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px clamp(28px,5vw,72px);align-items:center;padding-block:clamp(30px,4vw,56px)}.top img{width:100%;border-radius:12px}.top a{color:var(--sky)}.top h1{margin:10px 0 14px;font-size:clamp(27px,3.6vw,44px)}.back a{display:inline-block;padding:8px 0;font-size:16px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(28px,5vw,72px);align-items:start}.two ul{list-style:disc;padding-left:1.2em;margin-top:16px}.two li{padding:5px 0}.two h2{font-size:clamp(23px,2.6vw,32px)}.safe{padding:26px 30px;border-radius:14px;background:#fff7c9;border:2px solid #fae54d}
+.walk{list-style:none;margin:28px 0 0;padding:0;counter-reset:w;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.walk li{counter-increment:w;padding:22px 26px;border-radius:14px;background:#fff}.walk h3:before{content:counter(w) ". "}.walk p{margin-top:6px}
+dl.qa{margin-top:24px;border-bottom:1px solid var(--line)}.qa div{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:6px 32px;padding:16px 0}.qa dt{color:var(--ink);font-weight:700}.qa dd{font-weight:400}.solar .more{margin-top:14px}.solar .more a{padding:8px 0}
+@media(max-width:800px){.top,.two,.walk,.qa div{grid-template-columns:minmax(0,1fr)}.safe{padding:20px 22px}.walk li{padding:18px 20px}}
