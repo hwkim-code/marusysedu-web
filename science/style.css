@@ -134,7 +134,7 @@ header nav a[aria-current=page]{box-shadow:none;background:#f1f2f5;border-radius
 @media(max-width:400px){.sw{gap:6px}.sw b{font-size:15px}.sw a{min-width:0;padding-inline:13px;font-size:15px}}
 .pv>.sw{background:var(--night);color:#fff;border-color:#2b3858}.pv>.sw a{color:#fff;border-color:#fff}.pv>.sw a[aria-current]{background:var(--sky);border-color:var(--sky);color:var(--night)}
 
-/* 상단 메뉴: 왼쪽에 과학수업제안 홈 버튼, 맨 오른쪽에 다른 제품으로 가는 버튼 */
+/* 상단 메뉴: 왼쪽에 과학수업 제안 홈 버튼, 맨 오른쪽에 다른 제품으로 가는 버튼 */
 .home,header nav a.ot-vs,header nav a.ot-mx{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:4px 16px;border-radius:10px;font-size:16px;font-weight:700;line-height:1.3;text-decoration:none}
 .home{border:1px solid var(--ink);color:var(--ink)}.home:hover{text-decoration:underline}
 header:has(.home) nav{margin-right:0}.flogo{display:block;padding:0 0 10px}.flogo img{width:140px}header nav a.ot-vs{background:var(--night);color:#fff}header nav a.ot-mx{background:var(--orange);color:var(--ink)}
