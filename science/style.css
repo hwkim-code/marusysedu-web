@@ -128,3 +128,9 @@ header nav a[aria-current=page]{box-shadow:none;background:#f1f2f5;border-radius
 @media(max-width:680px){.no{gap:4px 8px;flex-wrap:wrap}.no a{font-size:15px}.no button{min-width:86px;padding-inline:4px;font-size:13px}}
 @media(max-width:385px){.no{gap:4px 6px}.no a{font-size:14px}.no button{min-width:0;width:62px;line-height:1.25}}
 .kn{margin-top:14px}
+
+/* 제품 소개와 수업·주문 페이지를 오가는 버튼. 세 사이트(science, mx2-as, vespera)의 자리와 크기를 같게 둔다. */
+.sw{display:flex;align-items:center;gap:8px;padding:9px max(5vw,18px,calc((100vw - 1200px)/2));background:#fff;color:var(--ink);border-bottom:1px solid var(--line)}.sw b{margin-right:auto;font-size:16px;font-weight:700}
+.sw a{display:inline-flex;align-items:center;justify-content:center;min-width:116px;min-height:44px;padding:4px 16px;border:1px solid var(--ink);border-radius:22px;color:var(--ink);font-size:16px;font-weight:700;line-height:1.3;text-decoration:none}.sw a:hover{text-decoration:underline}.sw a[aria-current]{background:var(--orange);border-color:var(--orange);color:var(--ink)}
+@media(max-width:400px){.sw{gap:6px}.sw b{font-size:15px}.sw a{min-width:0;padding-inline:13px;font-size:15px}}
+.pv>.sw{background:var(--night);color:#fff;border-color:#2b3858}.pv>.sw a{color:#fff;border-color:#fff}.pv>.sw a[aria-current]{background:var(--sky);border-color:var(--sky);color:var(--night)}
